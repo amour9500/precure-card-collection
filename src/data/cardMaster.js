@@ -2330,6 +2330,16 @@ export const CARD_MASTER = [
     "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000099703_uhZvVRg.jpg"
   },
   {
+    "id": "wafer-9-21",
+    "category": "wafer",
+    "release": "9弾",
+    "cardNo": "No.21",
+    "rarity": "MR",
+    "name": "プリキュアオールスターズ(ワンダフル・スカイ・フローラ・ピーチ)",
+    "series": "プリキュアオールスターズ",
+    "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000099713_S6WiY6H.jpg"
+  },
+  {
     "id": "wafer-9-22",
     "category": "wafer",
     "release": "9弾",
@@ -2378,26 +2388,6 @@ export const CARD_MASTER = [
     "name": "キュアバタフライ",
     "series": "ひろがるスカイ！プリキュア",
     "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000099763_PA66Akh.jpg"
-  },
-  {
-    "id": "wafer-9-21",
-    "category": "wafer",
-    "release": "9弾",
-    "cardNo": "No.21",
-    "rarity": "MR",
-    "name": "プリキュアオールスターズ(ワンダフル・スカイ・フローラ・ピーチ)",
-    "series": "プリキュアオールスターズ",
-    "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000099713_S6WiY6H.jpg"
-  },
-  {
-    "id": "wafer-10-12",
-    "category": "wafer",
-    "release": "10弾",
-    "cardNo": "No.12",
-    "rarity": "R",
-    "name": "レジーナ",
-    "series": "ドキドキ！プリキュア",
-    "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000105443_A26AzoW.jpg"
   },
   {
     "id": "wafer-10-01",
@@ -2510,6 +2500,16 @@ export const CARD_MASTER = [
     "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000105433_RAgn7jx.jpg"
   },
   {
+    "id": "wafer-10-12",
+    "category": "wafer",
+    "release": "10弾",
+    "cardNo": "No.12",
+    "rarity": "R",
+    "name": "レジーナ",
+    "series": "ドキドキ！プリキュア",
+    "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000105442_K5U9eDN.jpg"
+  },
+  {
     "id": "wafer-10-13",
     "category": "wafer",
     "release": "10弾",
@@ -2620,16 +2620,6 @@ export const CARD_MASTER = [
     "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000105553_5J5XmTG.jpg"
   },
   {
-    "id": "wafer-10-25",
-    "category": "wafer",
-    "release": "10弾",
-    "cardNo": "No.25",
-    "rarity": "HR",
-    "name": "キュアスター",
-    "series": "スター☆トゥインクルプリキュア",
-    "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000105573_r2Cia8J.jpg"
-  },
-  {
     "id": "wafer-10-24",
     "category": "wafer",
     "release": "10弾",
@@ -2638,6 +2628,16 @@ export const CARD_MASTER = [
     "name": "キュアハート",
     "series": "ドキドキ！プリキュア",
     "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000105563_twQsqlT.jpg"
+  },
+  {
+    "id": "wafer-10-25",
+    "category": "wafer",
+    "release": "10弾",
+    "cardNo": "No.25",
+    "rarity": "HR",
+    "name": "キュアスター",
+    "series": "スター☆トゥインクルプリキュア",
+    "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000105573_r2Cia8J.jpg"
   },
   {
     "id": "wafer-10-26",
@@ -2658,6 +2658,36 @@ export const CARD_MASTER = [
     "name": "キュアワンダフル＆キュアブラック",
     "series": "プリキュアオールスターズ",
     "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000105593_wUqtU5L.jpg"
+  },
+  {
+    "id": "wafer-11-01",
+    "category": "wafer",
+    "release": "11弾",
+    "cardNo": "No.01",
+    "rarity": "SR",
+    "name": "キュアアイドル",
+    "series": "キミとアイドルプリキュア♪",
+    "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000109903_NMyFgYl.jpg"
+  },
+  {
+    "id": "wafer-11-02",
+    "category": "wafer",
+    "release": "11弾",
+    "cardNo": "No.02",
+    "rarity": "N",
+    "name": "キュアウインク",
+    "series": "キミとアイドルプリキュア♪",
+    "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000109913_V69b2BT.jpg"
+  },
+  {
+    "id": "wafer-11-03",
+    "category": "wafer",
+    "release": "11弾",
+    "cardNo": "No.03",
+    "rarity": "N",
+    "name": "キュアキュンキュン",
+    "series": "キミとアイドルプリキュア♪",
+    "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000109923_voM1bDH.jpg"
   },
   {
     "id": "wafer-11-04",
@@ -2738,36 +2768,6 @@ export const CARD_MASTER = [
     "name": "校長先生＆モフルン",
     "series": "魔法つかいプリキュア！",
     "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000110003_GOvpjlp.jpg"
-  },
-  {
-    "id": "wafer-11-01",
-    "category": "wafer",
-    "release": "11弾",
-    "cardNo": "No.01",
-    "rarity": "SR",
-    "name": "キュアアイドル",
-    "series": "キミとアイドルプリキュア♪",
-    "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000109903_NMyFgYl.jpg"
-  },
-  {
-    "id": "wafer-11-02",
-    "category": "wafer",
-    "release": "11弾",
-    "cardNo": "No.02",
-    "rarity": "N",
-    "name": "キュアウインク",
-    "series": "キミとアイドルプリキュア♪",
-    "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000109913_V69b2BT.jpg"
-  },
-  {
-    "id": "wafer-11-03",
-    "category": "wafer",
-    "release": "11弾",
-    "cardNo": "No.03",
-    "rarity": "N",
-    "name": "キュアキュンキュン",
-    "series": "キミとアイドルプリキュア♪",
-    "imageUrl": "https://makeshop-multi-images.akamaized.net/fullshokugan/itemimages/0000000109923_voM1bDH.jpg"
   },
   {
     "id": "wafer-11-12",
