@@ -22,12 +22,13 @@ export const SERIES_OPTIONS = [
   'わんだふるぷりきゅあ！',
   'キミとアイドルプリキュア♪',
   '名探偵プリキュア！',
+  'ファンたじっくプリキュア！',
   'プリキュアオールスターズ',
 ];
 
 export const CATEGORY_OPTIONS = {
   wafer: {
-    rarities: ['N', 'R', 'SR', 'SSR', 'HR', 'MR', '1000th ANV.', 'AR'],
+    rarities: ['N', 'R', 'SR', 'SSR', 'HR', 'MR', '1000th ANV.', 'AR', 'VR'],
     releases: Array.from({ length: 14 }, (_, index) => `${index + 1}弾`),
   },
   gummy: {
