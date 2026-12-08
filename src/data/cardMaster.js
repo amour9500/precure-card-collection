@@ -12625,7 +12625,7 @@ export const CARD_MASTER = [
     "release": "トロピカル～ジュ！プリキュア クリアカードコレクションガム",
     "cardNo": "No.12",
     "rarity": "なし",
-    "name": "涼風さんご",
+    "name": "涼村さんご",
     "series": "トロピカル～ジュ！プリキュア",
     "imageUrl": "https://cdn.suruga-ya.jp/database/pics_webp/game/gl131557.jpg.webp"
   },
@@ -12675,7 +12675,7 @@ export const CARD_MASTER = [
     "release": "トロピカル～ジュ！プリキュア クリアカードコレクションガム",
     "cardNo": "No.17",
     "rarity": "なし",
-    "name": "涼風さんご",
+    "name": "涼村さんご",
     "series": "トロピカル～ジュ！プリキュア",
     "imageUrl": "https://cdn.suruga-ya.jp/database/pics_webp/game/gl131562.jpg.webp"
   },
