@@ -21074,7 +21074,7 @@ export const CARD_MASTER = [
     "rarity": "なし",
     "name": "犬飼いろは＆こむぎ",
     "series": "わんだふるぷりきゅあ！",
-    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_webp/game/gn813503.jpg.webp"
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_webp/game/892216194.jpg.webp"
   },
   {
     "id": "kirakira-04-25",
