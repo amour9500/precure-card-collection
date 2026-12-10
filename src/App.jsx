@@ -12,7 +12,7 @@ import Settings from './components/Settings';
 import ReleaseProgress from './components/ReleaseProgress';
 
 const initialFilters={query:'',release:'',rarity:'',series:'',ownedOnly:false,unownedOnly:false,favoriteOnly:false,noUnopenedOnly:false};
-const countFor=(card,state={})=>['gummy','sikishi','clearcard'].includes(card.category)?Number(state.ownedCount??(state.owned?1:0)):Number(state.unopenedCount??0)+Number(state.openedCount??(state.owned?1:0));
+const countFor=(card,state={})=>['gummy','sikishi','clearcard','kirakira'].includes(card.category)?Number(state.ownedCount??(state.owned?1:0)):Number(state.unopenedCount??0)+Number(state.openedCount??(state.owned?1:0));
 
 function CardPager({page,pageCount,onChange,position}){
  if(pageCount<=1)return null;

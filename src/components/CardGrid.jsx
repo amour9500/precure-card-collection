@@ -1,6 +1,6 @@
 import CardImage from './CardImage';
 function getCounts(card, state) {
-  if (['gummy','sikishi','clearcard'].includes(card.category)) { const total=Number(state.ownedCount??(state.owned?1:0)); return {total,label:`所持 ${total}枚`}; }
+  if (['gummy','sikishi','clearcard','kirakira'].includes(card.category)) { const total=Number(state.ownedCount??(state.owned?1:0)); return {total,label:`所持 ${total}枚`}; }
   const unopened=Number(state.unopenedCount??0); const opened=Number(state.openedCount??(state.owned?1:0));
   return {total:unopened+opened,label:`未開封 ${unopened}枚 / 開封済み ${opened}枚`};
 }
