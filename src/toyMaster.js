@@ -860,7 +860,7 @@ export const toyMaster = [
     "number": "CP-004",
     "name": "プリキュアキラルンリボン(映画ver.)",
     "memo": "Loppi限定 映画キミとアイドルプリキュア♪ グッズ付きムビチケコンビニ券購入特典",
-    "image": ""
+    "image": "https://cdn.suruga-ya.jp/database/pics_webp/game/607221998.jpg.webp"
   },
   {
     "id": "toy-2afab33a61af2b4eb4",
@@ -3080,7 +3080,7 @@ export const toyMaster = [
     "number": "C-016",
     "name": "変身スターカラーペン キュアコスモ",
     "memo": "スターカラーペン4(SG)収録",
-    "image": ""
+    "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000135802_4.jpg"
   },
   {
     "id": "toy-73943be5609ace8d25",
@@ -3090,7 +3090,7 @@ export const toyMaster = [
     "number": "C-017",
     "name": "プリンセススターカラーペン うお座",
     "memo": "スターカラーペン4(SG)収録",
-    "image": ""
+    "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000135802_5.jpg"
   },
   {
     "id": "toy-cd3c129a52b9f52546",
@@ -3100,7 +3100,7 @@ export const toyMaster = [
     "number": "C-018",
     "name": "プリンセススターカラーペン かに座",
     "memo": "スターカラーペン4(SG)収録",
-    "image": ""
+    "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000135802_6.jpg"
   },
   {
     "id": "toy-f8dbc92209f322b08b",
