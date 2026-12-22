@@ -8150,7 +8150,7 @@ export const toyMaster = [
     "number": "GP-041",
     "name": "パンダキュアデコル",
     "memo": "キュアデコルアレンジチャームセットEX収録",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/prettycure/images/a/a7/Cure_Decor_005.png/revision/latest/scale-to-width-down/100?cb=20251205172959"
   },
   {
     "id": "toy-e95baaa74f0d505930",
@@ -8260,7 +8260,7 @@ export const toyMaster = [
     "number": "GP-052",
     "name": "スイーツキュアデコル(パープルメッキカラーver.)",
     "memo": "キュアデコルアレンジチャームセットEX収録",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/prettycure/images/c/c1/Cure_Decor_104.png/revision/latest/scale-to-width-down/100?cb=20230128153615"
   },
   {
     "id": "toy-5c5376c238619c69a5",
@@ -8460,7 +8460,7 @@ export const toyMaster = [
     "number": "GP-072",
     "name": "かさキュアデコル(シルバーメッキカラーver.)",
     "memo": "キュアデコルアレンジチャームセット4収録",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/prettycure/images/5/55/Cure_Decor_126.png/revision/latest/scale-to-width-down/100?cb=20230128153616"
   },
   {
     "id": "toy-891aca549bd15523f5",
@@ -8758,9 +8758,9 @@ export const toyMaster = [
     "item": "キュアデコル",
     "release": "ガシャポン",
     "number": "GP-102",
-    "name": "ジュースキュアデコル(ブルーメッキカラーver",
-    "memo": ")",
-    "image": "キュアデコルアレンジチャームセット5収録"
+    "name": "ジュースキュアデコル(ブルーメッキカラーver)",
+    "memo": "キュアデコルアレンジチャームセット5収録",
+    "image": "https://static.wikia.nocookie.net/prettycure/images/6/68/Cure_Decor_165.png/revision/latest/scale-to-width-down/100?cb=20230128153616"
   },
   {
     "id": "toy-510c59a20b06467c71",
