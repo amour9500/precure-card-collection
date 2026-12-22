@@ -5887,7 +5887,7 @@ export const toyMaster = [
     "series": "Go！プリンセスプリキュア",
     "item": "ドレスアップキー",
     "release": "キャンペーン品",
-    "number": "CP-002",
+    "number": "CP-003",
     "name": "トワイライトキー",
     "memo": "スカーレットバイオリン早期購入特典",
     "image": "https://static.wikia.nocookie.net/prettycure/images/9/9a/GPPC_Dress_Up_Key_2.PNG/revision/latest?cb=20230222210929"
@@ -5897,7 +5897,7 @@ export const toyMaster = [
     "series": "Go！プリンセスプリキュア",
     "item": "ドレスアップキー",
     "release": "キャンペーン品",
-    "number": "CP-003",
+    "number": "CP-004",
     "name": "パンプキンドレスアップキー",
     "memo": "パンプキンドレスアップキーGETキャンペーン対象商品購入特典",
     "image": "https://static.wikia.nocookie.net/prettycure/images/9/97/GPPC_Dress_Up_Key_3.PNG/revision/latest?cb=20230222210929"
