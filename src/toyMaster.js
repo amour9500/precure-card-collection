@@ -6570,7 +6570,7 @@ export const toyMaster = [
     "number": "C-011",
     "name": "エースキュアラビーズ",
     "memo": "キュアラビーズ＆おしゃれアイテムセット収録",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/prettycure/images/5/5f/DPPC_merchandise_Ace_Cure_Lovead.png/revision/latest?cb=20230216032522"
   },
   {
     "id": "toy-9bf7206cacdf3adec0",
