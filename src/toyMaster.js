@@ -4730,7 +4730,7 @@ export const toyMaster = [
     "number": "CP-002",
     "name": "モフルンさくらマフィン",
     "memo": "映画プリキュアドリームスターズ！ 映画オリジナルアニマルスイーツつき前売券付属",
-    "image": ""
+    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_09.jpg?20260324175034"
   },
   {
     "id": "toy-ef6fda5e1f2be6b91e",
@@ -4740,7 +4740,7 @@ export const toyMaster = [
     "number": "CP-003",
     "name": "ペコリンムースケーキ",
     "memo": "キラキラ☆プリキュアアラモード デビューキャンペーン対象商品購入特典",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_09.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/1/11/KKPCALM_Animal_Sweets_11.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-0e9855285d07dca54d",
