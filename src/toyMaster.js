@@ -319,8 +319,8 @@ export const toyMaster = [
     "release": "キャンディ",
     "number": "C-001",
     "name": "プリキュアマコトジュエル(キュアエクレール＆キュアアルカナ クリスマスver.)",
-    "memo": "",
-    "image": ""
+    "memo": "名探偵プリキュア！ブーツ付属",
+    "image": "/toy-images/toy-8e94418bcfec8b812f.png"
   },
   {
     "id": "toy-22bf7774fd6d640cb8",
@@ -440,7 +440,7 @@ export const toyMaster = [
     "number": "CP-004",
     "name": "プリキュアマコトジュエル(おでかけver.)",
     "memo": "loppi限定 映画名探偵プリキュア！ はなまる！おでかけセット付属",
-    "image": ""
+    "image": "/toy-images/toy-22bf7774fd6d640cb8.png"
   },
   {
     "id": "toy-02b122d16c25d46e04",
@@ -480,7 +480,7 @@ export const toyMaster = [
     "number": "T-004",
     "name": "プリキュアキラルンリボン(プリルンver.)",
     "memo": "まねっこアイドル♪おめめぱちぱちプリルン付属",
-    "image": ""
+    "image": "/toy-images/toy-02b122d16c25d46e04.png"
   },
   {
     "id": "toy-a6b65bdd33210dae8e",
@@ -900,7 +900,7 @@ export const toyMaster = [
     "number": "T-004",
     "name": "スカイトーンウィング",
     "memo": "スカイトーンセットウィング＆バタフライ収録",
-    "image": ""
+    "image": "/toy-images/toy-a6b65bdd33210dae8e.png"
   },
   {
     "id": "toy-8f5a776ac01dc90a29",
@@ -910,7 +910,7 @@ export const toyMaster = [
     "number": "T-005",
     "name": "スカイトーンバタフライ",
     "memo": "スカイトーンセットウィング＆バタフライ収録",
-    "image": ""
+    "image": "/toy-images/toy-8f5a776ac01dc90a29.png"
   },
   {
     "id": "toy-690d50bb49dd36689b",
@@ -920,7 +920,7 @@ export const toyMaster = [
     "number": "T-006",
     "name": "スカイトーンWフライング",
     "memo": "カラフルアクション★ミックスパレット付属",
-    "image": ""
+    "image": "/toy-images/toy-690d50bb49dd36689b.png"
   },
   {
     "id": "toy-353d533646f244f5ee",
@@ -4030,7 +4030,7 @@ export const toyMaster = [
     "number": "T-001",
     "name": "うさぎショートケーキ",
     "memo": "まぜまぜ変身！スイーツパクト付属、変身アニマルスイーツセット収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_henshin_01.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/f/f7/KKPCALM_Animal_Sweets_1.jpg/revision/latest?cb=20230223235046"
   },
   {
     "id": "toy-5375f078e620565565",
@@ -4040,7 +4040,7 @@ export const toyMaster = [
     "number": "T-002",
     "name": "リスプリン",
     "memo": "変身アニマルスイーツセット収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_henshin_02.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/5/57/KKPCALM_Animal_Sweets_2.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-3f74c2ffede235ecfe",
@@ -4050,7 +4050,7 @@ export const toyMaster = [
     "number": "T-003",
     "name": "ライオンアイス",
     "memo": "変身アニマルスイーツセット収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_henshin_03.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/d/d9/KKPCALM_Animal_Sweets_3.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-3160eefb86d10bd83a",
@@ -4060,7 +4060,7 @@ export const toyMaster = [
     "number": "T-004",
     "name": "キャットマカロン",
     "memo": "変身アニマルスイーツセット収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_henshin_04.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/2/22/KKPCALM_Animal_Sweets_4.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-bb7a52f4ad9111bef1",
@@ -4070,7 +4070,7 @@ export const toyMaster = [
     "number": "T-005",
     "name": "ドッグチョコレート",
     "memo": "変身アニマルスイーツセット収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_henshin_05.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/a/a6/KKPCALM_Animal_Sweets_5.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-9879ce5364372a4e7a",
@@ -4080,7 +4080,7 @@ export const toyMaster = [
     "number": "T-007",
     "name": "イチゴメロンパン",
     "memo": "バトンタッチアニマルスイーツセット収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_02.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/b/b8/KKPCALM_Animal_Sweets_8.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-476337e06c44d9fa17",
@@ -4090,7 +4090,7 @@ export const toyMaster = [
     "number": "T-008",
     "name": "モフルンチョコムース",
     "memo": "バトンタッチアニマルスイーツセット収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_03.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/8/83/KKPCALM_Animal_Sweets_9.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-cb63b81e0ee5794498",
@@ -4100,7 +4100,7 @@ export const toyMaster = [
     "number": "T-009",
     "name": "ペコリンドーナツ",
     "memo": "いただきますペコリン付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_01.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/7/79/KKPCALM_Animal_Sweets_10.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-1793942a72d93d8b21",
@@ -4110,7 +4110,7 @@ export const toyMaster = [
     "number": "T-010",
     "name": "ハリネズミフルーツタルト",
     "memo": "いらっしゃいませ！キラパティショップへ☆付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_07.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/c/cc/KKPCALM_Animal_Sweets_14.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-f82600f7d3d9cf2395",
@@ -4120,7 +4120,7 @@ export const toyMaster = [
     "number": "T-011",
     "name": "スワンシュークリーム",
     "memo": "いらっしゃいませ！キラパティショップへ☆付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_05.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/b/b1/KKPCALM_Animal_Sweets_15.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-31ae641ce2c521de91",
@@ -4130,7 +4130,7 @@ export const toyMaster = [
     "number": "T-012",
     "name": "イルカゼリー",
     "memo": "いらっしゃいませ！キラパティショップへ☆付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_06.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/b/b4/KKPCALM_Animal_Sweets_16.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-61fb291497a4230772",
@@ -4140,7 +4140,7 @@ export const toyMaster = [
     "number": "T-013",
     "name": "プードルチョコケーキ",
     "memo": "気分はおみせやさん♪アニマルスイーツショーケース付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_10.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/6/6e/KKPCALM_Animal_Sweets_17.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-fb8b2c1e3de60ff8a7",
@@ -4150,7 +4150,7 @@ export const toyMaster = [
     "number": "T-014",
     "name": "ヒツジカップケーキ",
     "memo": "つくっちゃお！アニマルスイーツアクセサリー付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_11.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/e/e6/KKPCALM_Animal_Sweets_19.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-02ca663f4c99b0477c",
@@ -4160,7 +4160,7 @@ export const toyMaster = [
     "number": "T-015",
     "name": "コトリカップケーキ",
     "memo": "つくっちゃお！アニマルスイーツアクセサリー付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_12.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/b/b4/KKPCALM_Animal_Sweets_20.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-69496b3f34ad90bc71",
@@ -4170,7 +4170,7 @@ export const toyMaster = [
     "number": "T-016",
     "name": "カンガルーカップケーキ",
     "memo": "つくっちゃお！アニマルスイーツアクセサリー付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_13.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/6/67/KKPCALM_Animal_Sweets_21.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-d16ee078ddb74d06ad",
@@ -4180,7 +4180,7 @@ export const toyMaster = [
     "number": "T-017",
     "name": "ハムスターカップケーキ",
     "memo": "つくっちゃお！アニマルスイーツアクセサリー付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_14.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/2/2b/KKPCALM_Animal_Sweets_22.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-95b20e04632476c175",
@@ -4190,7 +4190,7 @@ export const toyMaster = [
     "number": "T-018",
     "name": "レッサーパンダカップケーキ",
     "memo": "つくっちゃお！アニマルスイーツアクセサリー付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_15.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/c/c5/KKPCALM_Animal_Sweets_23.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-9f4021ec5b745385cf",
@@ -4200,7 +4200,7 @@ export const toyMaster = [
     "number": "T-019",
     "name": "フラミンゴチュロス",
     "memo": "アニマルスイーツセット1収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_21.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/a/a9/KKPCALM_Animal_Sweets_28.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-3a53564b6a333923bb",
@@ -4210,7 +4210,7 @@ export const toyMaster = [
     "number": "T-020",
     "name": "くまパンケーキ",
     "memo": "アニマルスイーツセット1収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_22.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/0/06/KKPCALM_Animal_Sweets_30.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-5f18901bde7ce0c81f",
@@ -4220,7 +4220,7 @@ export const toyMaster = [
     "number": "T-021",
     "name": "パンダクッキー",
     "memo": "アニマルスイーツセット1収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_23.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/d/da/KKPCALM_Animal_Sweets_40.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-b649b6160554fdadca",
@@ -4230,7 +4230,7 @@ export const toyMaster = [
     "number": "T-022",
     "name": "ペガサスパフェ",
     "memo": "キュアパルフェ変身アニマルスイーツセット収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_henshin_06.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/1/17/KKPCALM_Animal_Sweets_6.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-83a47c9cb056b447d7",
@@ -4240,7 +4240,7 @@ export const toyMaster = [
     "number": "T-023",
     "name": "ペンギンかきごおり",
     "memo": "キュアパルフェ変身アニマルスイーツセット収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_32.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/2/25/KKPCALM_Animal_Sweets_35.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-c36048cd64cea2c973",
@@ -4250,7 +4250,7 @@ export const toyMaster = [
     "number": "T-024",
     "name": "キリンミルクレープ",
     "memo": "アニマルスイーツセット2収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_24.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/2/2c/KKPCALM_Animal_Sweets_32.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-f1c3006fc715feb13c",
@@ -4260,7 +4260,7 @@ export const toyMaster = [
     "number": "T-025",
     "name": "ひよこケーキポップ",
     "memo": "アニマルスイーツセット2収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_35.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/9/91/KKPCALM_Animal_Sweets_51.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-63b6bbd12e36491165",
@@ -4270,7 +4270,7 @@ export const toyMaster = [
     "number": "T-026",
     "name": "うさぎクッキー",
     "memo": "アニマルスイーツセット2収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_33.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/a/a8/KKPCALM_Animal_Sweets_44.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-402e75966fbcdd7c84",
@@ -4280,7 +4280,7 @@ export const toyMaster = [
     "number": "T-027",
     "name": "スイーツキャッスル",
     "memo": "キラキラルクリーマー付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_henshin_07.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/a/aa/KKPCALM_Animal_Sweets_7.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-1b4907922b9ecf1e5c",
@@ -4320,7 +4320,7 @@ export const toyMaster = [
     "number": "GP-004",
     "name": "シロイルカいちごだいふく",
     "memo": "アニマルスイーツチャームネックレス収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_16.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/8/81/KKPCALM_merchandise_Gashapon_Animal_Sweets_Charm_Necklace_-_Beluga_Whale_Strawberry_Daifuku_Charm_Necklace.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-720e312d8ac46f49f5",
@@ -4330,7 +4330,7 @@ export const toyMaster = [
     "number": "GP-005",
     "name": "ペコリンクッキー",
     "memo": "アニマルスイーツチャームネックレス2収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_18.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/f/f4/KKPCALM_merchandise_Gashapon_Animal_Sweets_Charm_Necklace_2_-_Pekorin_Cookies_Charm_Necklace.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-0409e857b316cfef9a",
@@ -4360,7 +4360,7 @@ export const toyMaster = [
     "number": "GP-008",
     "name": "プードルチョコケーキ(ピンクver.)",
     "memo": "アニマルスイーツチャームネックレス2収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_25.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/f/f0/KKPCALM_merchandise_Gashapon_Animal_Sweets_Charm_Necklace_2_-_Poodle_Chocolate_Cake_Charm_Necklace.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-633b4b46273566d2c3",
@@ -4370,7 +4370,7 @@ export const toyMaster = [
     "number": "GP-009",
     "name": "キラリンケーキポップ",
     "memo": "アニマルスイーツチャームネックレス3収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_36.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/9/9f/KKPCALM_merchandise_Gashapon_Animal_Sweets_Charm_Necklace_3_-_Kirarin_Cake_Pops_Charm_Necklace.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-2c3df9f74587a88d1e",
@@ -4390,7 +4390,7 @@ export const toyMaster = [
     "number": "GP-011",
     "name": "シロイルカいちごだいふく(ピンクver.)",
     "memo": "アニマルスイーツチャームネックレス3収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_29.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/a/a5/KKPCALM_merchandise_Gashapon_Animal_Sweets_Charm_Necklace_3_-_Beluga_Whale_Strawberry_Daifuku_Charm_Necklace_Pink_ver.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-75b86e11b3e2a30d79",
@@ -4400,7 +4400,7 @@ export const toyMaster = [
     "number": "GP-012",
     "name": "くまパンケーキ(ちゃいろver.)",
     "memo": "アニマルスイーツチャームネックレス3収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_31.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/e/ec/KKPCALM_merchandise_Gashapon_Animal_Sweets_Charm_Necklace_3_-_Bear_Pancakes_Charm_Necklace_Brown_ver.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-46265451f09cf47550",
@@ -4420,7 +4420,7 @@ export const toyMaster = [
     "number": "GP-014",
     "name": "ペコリンクッキー(いちごピンクver.)",
     "memo": "アニマルスイーツチャームネックレスSP収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_41.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/b/b7/KKPCALM_merchandise_Gashapon_Animal_Sweets_Charm_SP_-_Pekorin_Cookies_Charm_%28Strawberry_Pink_ver.%29.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-bbf44154f26a2478fc",
@@ -4430,7 +4430,7 @@ export const toyMaster = [
     "number": "GP-015",
     "name": "フラミンゴチュロス(メイプルオレンジver.)",
     "memo": "アニマルスイーツチャームネックレスSP収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_39.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/d/d6/KKPCALM_merchandise_Gashapon_Animal_Sweets_Charm_SP_-_Flamingo_Churros_%28Maple_Orange_ver.%29.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-12fb5d55f33c2b5624",
@@ -4440,7 +4440,7 @@ export const toyMaster = [
     "number": "GP-016",
     "name": "キラリンケーキポップ(トロピカルver.)",
     "memo": "アニマルスイーツチャームネックレスSP収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_43.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/1/11/KKPCALM_merchandise_Gashapon_Animal_Sweets_Charm_SP_-_Kirarin_Cake_Pops_Charm_%28Tropical_ver.%29.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-9323bbb2baa34d4e0d",
@@ -4480,7 +4480,7 @@ export const toyMaster = [
     "number": "C-004",
     "name": "クジラグミ",
     "memo": "プリキュアアニマルスイーツ1、2収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_17.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/3/34/KKPCALM_Animal_Sweets_26.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-9d5b3524df15cef758",
@@ -4520,7 +4520,7 @@ export const toyMaster = [
     "number": "C-008",
     "name": "クジラグミ(ピンクver.)",
     "memo": "プリキュアアニマルスイーツ2収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_30.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/9/98/KKPCALM_Animal_Sweets_27.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-512266cfd6be48bfc5",
@@ -4540,7 +4540,7 @@ export const toyMaster = [
     "number": "C-010",
     "name": "アルパカクッキー",
     "memo": "プリキュアアニマルスイーツ3収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_42.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/0/0f/KKPCALM_Animal_Sweets_46.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-12b2dbcd4e5bafb1c9",
@@ -4550,7 +4550,7 @@ export const toyMaster = [
     "number": "C-011",
     "name": "ペコリン♪ケーキポップ",
     "memo": "プリキュアアニマルスイーツ3収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_44.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/3/36/KKPCALM_Animal_Sweets_54.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-da47da3b9c8f9b0677",
@@ -4560,7 +4560,7 @@ export const toyMaster = [
     "number": "C-012",
     "name": "しろくまブッシュドノエル",
     "memo": "キャラデコクリスマス キラキラ☆プリキュアアラモード付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_45.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/f/fd/KKPCALM_Animal_Sweets_38.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-388b3350cbc18e9bb3",
@@ -4570,7 +4570,7 @@ export const toyMaster = [
     "number": "F-001",
     "name": "うさぎホイップケーキポップ",
     "memo": "ユニクロUT購入特典",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_28.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/6/6d/KKPCALM_Animal_Sweets_49.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-adf7fe2046ca3fa4fb",
@@ -4580,7 +4580,7 @@ export const toyMaster = [
     "number": "F-002",
     "name": "スイーツキャッスルクッキー",
     "memo": "ユニクロUT購入特典",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_48.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/f/fa/KKPCALM_Animal_Sweets_47.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-37c72f039b8a1475c5",
@@ -4590,7 +4590,7 @@ export const toyMaster = [
     "number": "F-003",
     "name": "ペガサスパルフェケーキポップ",
     "memo": "ユニクロUT購入特典",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_47.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/5/5a/KKPCALM_Animal_Sweets_55.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-7823a5f68c157f3b95",
@@ -4600,7 +4600,7 @@ export const toyMaster = [
     "number": "M-001",
     "name": "うさぎショートケーキ ～たの幼プリキュアファンブックはる・なつver.～",
     "memo": "だいすきプリキュア！ キラキラ☆プリキュアアラモード＆プリキュアオールスターズファンブックはる・なつ付録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_26.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/f/fc/KKPCALM_Animal_Sweets_33.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-5b9dc00a36cbf2d05e",
@@ -4610,7 +4610,7 @@ export const toyMaster = [
     "number": "M-002",
     "name": "うさぎのハートケーキ",
     "memo": "キラキラ☆プリキュアアラモード アニマルスイーツつきえほん付録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_27.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/f/fb/KKPCALM_Animal_Sweets_34.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-ffb3d69de588c78965",
@@ -4620,7 +4620,7 @@ export const toyMaster = [
     "number": "M-003",
     "name": "メモワールミルフィーユ ～たの幼プリキュアファンブックあき・ふゆver.～",
     "memo": "だいすきプリキュア！ キラキラ☆プリキュアアラモード＆プリキュアオールスターズファンブックあき・ふゆ付録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_46.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/4/4a/KKPCALM_Animal_Sweets_39.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-854fe6d2020077544f",
@@ -4630,7 +4630,7 @@ export const toyMaster = [
     "number": "B-001",
     "name": "うさぎショートケーキ",
     "memo": "アニマルスイーツ入浴剤収録",
-    "image": ""
+    "image": "/toy-images/toy-353d533646f244f5ee.png"
   },
   {
     "id": "toy-4594e4abcf57694d02",
@@ -4640,7 +4640,7 @@ export const toyMaster = [
     "number": "B-002",
     "name": "ラッコクッキー",
     "memo": "アニマルスイーツ入浴剤収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_19.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/9/92/KKPCALM_Animal_Sweets_41.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-a14f458687b8fba8d1",
@@ -4650,7 +4650,7 @@ export const toyMaster = [
     "number": "B-003",
     "name": "ペコリンケーキポップ",
     "memo": "アニマルスイーツ入浴剤収録",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_20.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/3/3c/KKPCALM_Animal_Sweets_48.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-d905b960b42464f778",
@@ -4660,7 +4660,7 @@ export const toyMaster = [
     "number": "EV-001",
     "name": "ドリームケーキポップ",
     "memo": "キラキラ☆プリキュアアラモード ドリームステージ ～メチャまぜ♡キラパティレビュー～入場特典",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_34.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/c/ca/KKPCALM_Animal_Sweets_50.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-29f61bbe916bd1a4bb",
@@ -4670,7 +4670,7 @@ export const toyMaster = [
     "number": "EV-002",
     "name": "イチゴショートケーキ(ナムコver.)",
     "memo": "プリキュアなりきりスタジオなりきりパック購入特典",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/prettycure/images/5/55/KKPCALM_Animal_Sweets_56.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-a3de6628bf0b6c63ca",
@@ -4680,7 +4680,7 @@ export const toyMaster = [
     "number": "EV-003",
     "name": "リスプリン(ナムコver.)",
     "memo": "プリキュアなりきりスタジオなりきりパック購入特典",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/prettycure/images/5/59/KKPCALM_Animal_Sweets_57.jpg/revision/latest?cb=20230224032725"
   },
   {
     "id": "toy-3f27f4d74242512362",
@@ -4690,7 +4690,7 @@ export const toyMaster = [
     "number": "EV-004",
     "name": "ライオンアイス(ナムコver.)",
     "memo": "プリキュアなりきりスタジオなりきりパック購入特典",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/prettycure/images/7/78/KKPCALM_Animal_Sweets_58.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-1de12b1659b9aaaa01",
@@ -4700,7 +4700,7 @@ export const toyMaster = [
     "number": "EV-005",
     "name": "キャットマカロン(ナムコver.)",
     "memo": "プリキュアなりきりスタジオなりきりパック購入特典",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/prettycure/images/0/02/KKPCALM_Animal_Sweets_59.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-f8fd06667e9f2e6db1",
@@ -4710,7 +4710,7 @@ export const toyMaster = [
     "number": "EV-006",
     "name": "ドッグチョコレート(ナムコver.)",
     "memo": "プリキュアなりきりスタジオなりきりパック購入特典",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/prettycure/images/8/86/KKPCALM_Animal_Sweets_60.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-ee3c278ec96383caab",
@@ -4720,7 +4720,7 @@ export const toyMaster = [
     "number": "CP-001",
     "name": "サクラケーキだいふく",
     "memo": "映画プリキュアドリームスターズ！ 映画オリジナルアニマルスイーツつき前売券付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_08.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/9/94/KKPCALM_Animal_Sweets_12.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-2e18d1dcb3a5759bbd",
@@ -4730,7 +4730,7 @@ export const toyMaster = [
     "number": "CP-002",
     "name": "モフルンさくらマフィン",
     "memo": "映画プリキュアドリームスターズ！ 映画オリジナルアニマルスイーツつき前売券付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_09.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/7/7c/KKPCALM_Animal_Sweets_13.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-ef6fda5e1f2be6b91e",
@@ -4750,7 +4750,7 @@ export const toyMaster = [
     "number": "CP-004",
     "name": "メモワールミルフィーユ",
     "memo": "映画キラキラ☆プリキュアアラモード パリッと！想い出のミルフィーユ！プレゼントつき前売り券付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_37.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/2/29/KKPCALM_Animal_Sweets_36.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-ab006cafff8810a910",
@@ -4760,7 +4760,7 @@ export const toyMaster = [
     "number": "CP-005",
     "name": "キラリンクッキー",
     "memo": "映画キラキラ☆プリキュアアラモード パリッと！想い出のミルフィーユ！プレゼントつき前売り券付属",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_38.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/f/f3/Kirarin_Cookie_Animal_Sweet.png/revision/latest?cb=20170701114518"
   },
   {
     "id": "toy-25842e574cce99284c",
@@ -4770,7 +4770,7 @@ export const toyMaster = [
     "number": "CP-006",
     "name": "ハムスターパンプキンプリン",
     "memo": "ハムスターパンプキンプリンプレゼントキャンペーン対象商品購入特典",
-    "image": "https://toy.bandai.co.jp/ja/series/precure/images/alamode/sweets/about/btn_as_40.jpg?20260324175034"
+    "image": "https://static.wikia.nocookie.net/prettycure/images/d/d3/KKPCALM_Animal_Sweets_37.jpg/revision/latest?cb=20230224032724"
   },
   {
     "id": "toy-1db3bcc11b73e37aaa",
@@ -5130,7 +5130,7 @@ export const toyMaster = [
     "number": "C-001",
     "name": "リンクルストーンルビー",
     "memo": "プリキュアリンクルストーン収録",
-    "image": ""
+    "image": "/toy-images/toy-4594e4abcf57694d02.png"
   },
   {
     "id": "toy-923752d040101eadca",
@@ -5140,7 +5140,7 @@ export const toyMaster = [
     "number": "C-002",
     "name": "リンクルストーンサファイア",
     "memo": "プリキュアリンクルストーン収録",
-    "image": ""
+    "image": "/toy-images/toy-923752d040101eadca.png"
   },
   {
     "id": "toy-6085f4b4f67ccd4ee2",
@@ -5150,7 +5150,7 @@ export const toyMaster = [
     "number": "C-003",
     "name": "リンクルストーンピンクトルマリン",
     "memo": "プリキュアリンクルストーン収録",
-    "image": ""
+    "image": "https://toy.bandai.co.jp/ja/series/precure/images/maho/stone/common/list_stone/stn_silver_02.png?20260324175044"
   },
   {
     "id": "toy-b59ab24195048dc088",
@@ -5160,7 +5160,7 @@ export const toyMaster = [
     "number": "C-004",
     "name": "リンクルストーンペリドット",
     "memo": "プリキュアリンクルストーン収録",
-    "image": ""
+    "image": "https://toy.bandai.co.jp/ja/series/precure/images/maho/stone/common/list_stone/stn_silver_05.png?20260324175044"
   },
   {
     "id": "toy-7a0595ee82986d090f",
@@ -5170,7 +5170,7 @@ export const toyMaster = [
     "number": "C-005",
     "name": "リンクルストーントパーズ",
     "memo": "プリキュアリンクルストーン2収録",
-    "image": ""
+    "image": "/toy-images/toy-6085f4b4f67ccd4ee2.png"
   },
   {
     "id": "toy-b97f21116c22d20c97",
@@ -5180,7 +5180,7 @@ export const toyMaster = [
     "number": "C-006",
     "name": "リンクルストーンアメジスト",
     "memo": "プリキュアリンクルストーン2収録",
-    "image": ""
+    "image": "https://toy.bandai.co.jp/ja/series/precure/images/maho/stone/common/list_stone/stn_silver_07.png?20260324175044"
   },
   {
     "id": "toy-0315ab5ee95c54b8fb",
@@ -5190,7 +5190,7 @@ export const toyMaster = [
     "number": "C-007",
     "name": "リンクルストーンガーネット",
     "memo": "プリキュアリンクルストーン2収録",
-    "image": ""
+    "image": "https://toy.bandai.co.jp/ja/series/precure/images/maho/stone/common/list_stone/stn_silver_06.png?20260324175044"
   },
   {
     "id": "toy-59e5d29a71e4e9f51d",
@@ -5310,7 +5310,7 @@ export const toyMaster = [
     "number": "B-001",
     "name": "リンクルストーンエメラルド",
     "memo": "プリキュアリンクルストーン入浴剤収録",
-    "image": ""
+    "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000105986_3.jpg"
   },
   {
     "id": "toy-63f4cce2d2f742de16",
@@ -5873,6 +5873,16 @@ export const toyMaster = [
     "image": "https://static.wikia.nocookie.net/prettycure/images/8/84/GPPC_Dress_Up_Key_1.PNG/revision/latest?cb=20230222210928"
   },
   {
+    "id": "toy-76af786a8978f8uwu8",
+    "series": "Go！プリンセスプリキュア",
+    "item": "ドレスアップキー",
+    "release": "キャンペーン品",
+    "number": "CP-002",
+    "name": "オールスターズドレスアップキー",
+    "memo": "映画プリキュアオールスターズ 春のカーニバル♪入場特典",
+    "image": "https://static.wikia.nocookie.net/prettycure/images/b/b9/GPPC_Dress_Up_Key_21.PNG/revision/latest?cb=20230222210931"
+  },
+  {
     "id": "toy-e9c135b269145e17aa",
     "series": "Go！プリンセスプリキュア",
     "item": "ドレスアップキー",
@@ -6240,7 +6250,7 @@ export const toyMaster = [
     "number": "GP-005",
     "name": "ロゼッタキュアラビーズ(ピンクベースver.)",
     "memo": "キュアラビーズコレクション1収録",
-    "image": "https://gashapon.jp/images/items/517002_5.jpg"
+    "image": "/toy-images/toy-b97f21116c22d20c97.png"
   },
   {
     "id": "toy-a3eb370384e8fdf23d",
@@ -6250,7 +6260,7 @@ export const toyMaster = [
     "number": "GP-006",
     "name": "ソードキュアラビーズ(ピンクベースver.)",
     "memo": "キュアラビーズコレクション1収録",
-    "image": "https://gashapon.jp/images/items/517002_6.jpg"
+    "image": "/toy-images/toy-a3eb370384e8fdf23d.png"
   },
   {
     "id": "toy-6ae343dac2828acfda",
@@ -6300,7 +6310,7 @@ export const toyMaster = [
     "number": "GP-011",
     "name": "ダイヤモンドキュアラビーズ(ピンクベースver.)",
     "memo": "キュアラビーズコレクション2収録",
-    "image": "https://gashapon.jp/images/items/517006_5.jpg"
+    "image": "/toy-images/toy-6ae343dac2828acfda.png"
   },
   {
     "id": "toy-603673ab58ef98229d",
@@ -6370,7 +6380,7 @@ export const toyMaster = [
     "number": "GP-018",
     "name": "ガラガラキュアラビーズ(ホワイトベースver.)",
     "memo": "キュアラビーズコレクション3収録",
-    "image": "https://gashapon.jp/images/items/517009_6.jpg"
+    "image": "/toy-images/toy-603673ab58ef98229d.png"
   },
   {
     "id": "toy-e1667133b0c7a22991",
@@ -6390,7 +6400,7 @@ export const toyMaster = [
     "number": "GP-020",
     "name": "ハートキュアラビーズA(ホワイトベースver.)",
     "memo": "キュアラビーズコレクション3収録",
-    "image": "https://gashapon.jp/images/items/517009_8.jpg"
+    "image": "/toy-images/toy-e1667133b0c7a22991.png"
   },
   {
     "id": "toy-cdff764cf327db4831",
@@ -6420,7 +6430,7 @@ export const toyMaster = [
     "number": "GP-023",
     "name": "鏡キュアラビーズ(ピンクベースver.)",
     "memo": "キュアラビーズコレクション4収録",
-    "image": "https://gashapon.jp/images/items/517015_3.jpg"
+    "image": "/toy-images/toy-cdff764cf327db4831.png"
   },
   {
     "id": "toy-4a08ad13508a7d3bef",
@@ -6430,7 +6440,7 @@ export const toyMaster = [
     "number": "GP-024",
     "name": "宝石キュアラビーズ(ピンクベースver.)",
     "memo": "キュアラビーズコレクション4収録",
-    "image": "https://gashapon.jp/images/items/517015_4.jpg"
+    "image": "/toy-images/toy-4a08ad13508a7d3bef.png"
   },
   {
     "id": "toy-775847cd61a4cd4ba4",
@@ -6440,7 +6450,7 @@ export const toyMaster = [
     "number": "GP-025",
     "name": "ひつじキュアラビーズ(ピンクベースver.)",
     "memo": "キュアラビーズコレクション4収録",
-    "image": "https://gashapon.jp/images/items/517015_5.jpg"
+    "image": "/toy-images/toy-775847cd61a4cd4ba4.png"
   },
   {
     "id": "toy-3e45fcc269f10edc50",
@@ -6490,7 +6500,7 @@ export const toyMaster = [
     "number": "C-003",
     "name": "ハートキュアラビーズB(ピンクカラーver.)",
     "memo": "プリキュアキュアラビーズアクセサリー収録",
-    "image": ""
+    "image": "/toy-images/toy-3e45fcc269f10edc50.png"
   },
   {
     "id": "toy-23299e891df4ca3010",
@@ -6640,7 +6650,7 @@ export const toyMaster = [
     "number": "B-003",
     "name": "プリキュアラビーズ(キュアロゼッタ)(ピンクカラーver.)",
     "memo": "キュアラビーズ付き入浴剤収録",
-    "image": ""
+    "image": "/toy-images/toy-23299e891df4ca3010.png"
   },
   {
     "id": "toy-a6fad763371333db06",
@@ -6650,7 +6660,7 @@ export const toyMaster = [
     "number": "B-004",
     "name": "ダイヤモンドキュアラビーズ(ピンクカラーver.)",
     "memo": "キュアラビーズ付き入浴剤収録",
-    "image": ""
+    "image": "/toy-images/toy-a6fad763371333db06.png"
   },
   {
     "id": "toy-cb080009360c31393a",
@@ -7850,7 +7860,7 @@ export const toyMaster = [
     "number": "GP-011",
     "name": "モモキュアデコル",
     "memo": "キュアデコルアレンジチャーム2収録",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/prettycure/images/9/96/Cure_Decor_025.png/revision/latest/scale-to-width-down/100?cb=20230128153614"
   },
   {
     "id": "toy-84f293f763d191d05e",
@@ -9880,7 +9890,7 @@ export const toyMaster = [
     "number": "T-009",
     "name": "クレッシェンドジュエル",
     "memo": "不思議なタッチ鍵盤♪ヒーリングチェスト付属",
-    "image": ""
+    "image": "/toy-images/toy-cb080009360c31393a.png"
   },
   {
     "id": "toy-0c4763fea952528c59",
@@ -11320,7 +11330,7 @@ export const toyMaster = [
     "number": "T-112",
     "name": "プリキュアの種(キュアブロッサム)(Pretty Memories ver.)",
     "memo": "Pretty Memories ハートキャッチプリキュア！ 変身香水 ココロパフューム付属",
-    "image": ""
+    "image": "/toy-images/toy-0c4763fea952528c59.png"
   },
   {
     "id": "toy-ed8b3eda0581e9accf",
@@ -11330,7 +11340,7 @@ export const toyMaster = [
     "number": "T-113",
     "name": "プリキュアの種(キュアマリン)(Pretty Memories ver.)",
     "memo": "Pretty Memories ハートキャッチプリキュア！ 変身香水 ココロパフューム付属",
-    "image": ""
+    "image": "/toy-images/toy-ed8b3eda0581e9accf.png"
   },
   {
     "id": "toy-da6675e7afa920af82",

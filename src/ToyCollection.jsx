@@ -55,7 +55,7 @@ export default function ToyCollection({ onBack }) {
   const selectedIndex=filtered.findIndex(t=>t.id===selectedId);
   const selected=selectedIndex>=0?filtered[selectedIndex]:null;
   const changeFilter = (setter, value) => { setter(value); setPage(1); setSelectedId(null); };
-  const cardInfo=(t)=> <><div className="imageBox"><img src={t.image||''} alt={t.name} loading="lazy" style={{maxWidth:'100%',maxHeight:'100%',objectFit:'contain'}} onError={e=>{e.currentTarget.style.display='none'}} /></div><div className="body"><div className="badges"><span>{t.release}</span><span>{t.number}</span></div><h3>{t.name}</h3><small>{t.item}<br/>{t.series}</small><div className={(counts[t.id]||0)>0?'countDisplay ownedCount':'countDisplay'}><b>合計 {counts[t.id]||0}個</b><span>所持 {counts[t.id]||0}個</span></div></div></>;
+  const cardInfo=(t)=> <><div className="imageBox"><img src={t.image||''} alt={t.name} loading="lazy" style={{maxWidth:'100%',maxHeight:'100%',objectFit:'contain'}} onError={e=>{e.currentTarget.style.display='none'; const label=e.currentTarget.nextElementSibling; if(label) label.style.display='block';}} /><span className="toy-image-missing" style={{display:'none',color:'#40516a',padding:12}}>画像未登録</span></div><div className="body"><div className="badges"><span>{t.release}</span><span>{t.number}</span></div><h3>{t.name}</h3><small>{t.item}<br/>{t.series}</small><div className={(counts[t.id]||0)>0?'countDisplay ownedCount':'countDisplay'}><b>合計 {counts[t.id]||0}個</b><span>所持 {counts[t.id]||0}個</span></div></div></>;
   return <section className="toy-page">
     <style>{`
       .toy-page{color:#17263d;min-width:0}
@@ -89,7 +89,26 @@ export default function ToyCollection({ onBack }) {
     {error&&<p role="alert" style={{background:'#fff1f1',color:'#922',padding:12}}>{error}</p>}
     {selected ? <section className="detailScreen">
       <div className="detailHead"><button type="button" onClick={()=>setSelectedId(null)}>← 一覧へ戻る</button><h2>おもちゃ詳細</h2><span>{selectedIndex+1} / {filtered.length}</span></div>
-      <div className="detailArtwork">{selected.image?<img src={selected.image} alt={selected.name}/>:<span>画像未登録</span>}</div>
+      <div className="detailArtwork">
+  {selected.image ? (
+    <>
+      <img
+        src={selected.image}
+        alt={selected.name}
+        onError={(e) => {
+          e.currentTarget.style.display = "none";
+          const label = e.currentTarget.nextElementSibling;
+          if (label) label.style.display = "block";
+        }}
+      />
+      <span style={{ display: "none", color: "#40516a" }}>
+        画像未登録
+      </span>
+    </>
+  ) : (
+    <span>画像未登録</span>
+  )}
+</div>
       <div className="detailInfo"><dl>{[['入手経路',selected.release],['番号',selected.number],['名前',selected.name],['シリーズ',selected.series],['項目',selected.item],['メモ',selected.memo]].map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v||'未登録'}</dd></div>)}</dl>
       <div className="quantityPanel"><h3>所持個数 <strong>合計 {counts[selected.id]||0}個</strong></h3><div className="counterRow"><span>所持個数</span><div className="counterControls"><button type="button" disabled={!ready} onClick={()=>update(selected.id,Math.max(0,(counts[selected.id]||0)-1))}>−</button><b>{counts[selected.id]||0}個</b><button type="button" disabled={!ready} onClick={()=>update(selected.id,(counts[selected.id]||0)+1)}>＋</button></div></div></div></div>
       <div className="detailPager"><button type="button" disabled={selectedIndex<=0} onClick={()=>setSelectedId(filtered[selectedIndex-1].id)}>← 前のおもちゃ</button><button type="button" disabled={selectedIndex>=filtered.length-1} onClick={()=>setSelectedId(filtered[selectedIndex+1].id)}>次のおもちゃ →</button></div>
